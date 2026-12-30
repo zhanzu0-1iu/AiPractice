@@ -221,7 +221,7 @@ def train_classification_model(
                     # 保存模型权重
                     # 如果有模型保存器，保存模型
                     if model_saver is not None:
-                        model_saver(model, val_acc, epoch_id)
+                        model_saver(model, epoch_id, val_acc )
 
                     # 如果有早停器，检查是否应该早停
                     if early_stopping is not None:
